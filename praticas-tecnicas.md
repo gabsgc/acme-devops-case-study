@@ -114,8 +114,6 @@ Durante o Natal, a ACME não conseguiu lidar com o pico de vendas, resultando em
 ## Conclusão
 As práticas descritas representam um **roadmap estratégico de evolução DevOps** para a ACME, integrando automação, segurança, confiabilidade e cultura. A adoção dessas práticas deve ser gradual, priorizando capacitação, integração entre times e evolução contínua das métricas de desempenho e resiliência.
 
-
 ### ✍️ Autor
 **Gabriela Garcia**  
-Estudo desenvolvido no contexto da disciplina **Cultura e Práticas DevOps – Pós-graduação em Arquitetura de Software, PUC Minas**  
-📅 2025  
+Estudo desenvolvido no contexto da disciplina **Cultura e Práticas DevOps – Pós-graduação em Arquitetura de Software Distribuído, PUC Minas**  
