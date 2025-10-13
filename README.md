@@ -12,7 +12,7 @@ Este estudo de caso foi desenvolvido como parte da Pós-graduação em Arquitetu
 
 Propor uma jornada de transformação DevOps para a ACME, integrando aspectos técnicos (como CI/CD, observabilidade, DevSecOps, Engenharia do Caos) e culturais (como colaboração e aprendizado contínuo) para criar um fluxo de entrega de software previsível, seguro e sustentável.
 
-### ⚙️ Práticas Técnicas Aplicadas
+### ⚙️ [Práticas Técnicas Aplicadas](https://github.com/gabsgc/acme-devops-case-study/blob/main/praticas-tecnicas.md)
 
 - **Infrastructure as Code (IaC)** – Automatização e versionamento da infraestrutura
 - **Continuous Integration (CI)** – Builds e testes automatizados
@@ -21,7 +21,7 @@ Propor uma jornada de transformação DevOps para a ACME, integrando aspectos t�
 - **DevSecOps** – Segurança incorporada ao ciclo de desenvolvimento
 - **Chaos Engineering** – Testes de resiliência e antecipação de falhas
 
-### 👥 Práticas de Processo e Cultura
+### 👥 [Práticas de Processo e Cultura](https://github.com/gabsgc/acme-devops-case-study/blob/main/praticas-processo-cultura.md)
 
 - **Collaboration between Dev and Ops** – Alinhamento entre equipes e visão compartilhada
 - **Continuous Learning** – Melhoria contínua e aprendizado através da prática ágil
