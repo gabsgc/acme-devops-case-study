@@ -12,7 +12,7 @@ This case study was developed as part of the Postgraduate Program in Software Ar
 
 To design a DevOps transformation journey for ACME by integrating technical practices (e.g., CI/CD, observability, DevSecOps, Chaos Engineering) and cultural practices (e.g., collaboration and continuous learning) to establish a predictable, secure, and sustainable software delivery flow.
 
-### ⚙️ Applied Technical Practices
+### ⚙️ [Applied Technical Practices](https://github.com/gabsgc/acme-devops-case-study/blob/main/praticas-tecnicas.md)
 
 - **Infrastructure as Code (IaC)** – Automated and versioned infrastructure
 - **Continuous Integration (CI)** – Automated builds and testing
@@ -21,7 +21,7 @@ To design a DevOps transformation journey for ACME by integrating technical prac
 - **DevSecOps** – Security built into every stage of the pipeline
 - **Chaos Engineering** – Resilience testing and failure anticipation
 
-### 👥 Process and Culture Practices
+### 👥 [Process and Culture Practices](https://github.com/gabsgc/acme-devops-case-study/blob/main/praticas-processo-cultura.md)
 
 **Collaboration between Dev and Ops** – Shared goals and aligned workflows
 
