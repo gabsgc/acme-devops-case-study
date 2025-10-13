@@ -34,9 +34,6 @@ Propor uma jornada de transformação DevOps para a ACME, integrando aspectos t�
 
 ### 🧠 Tecnologias Referenciadas
 
-Terraform, Ansible, Jenkins, GitHub Actions, Azure DevOps, Elastic Stack, Grafana, Jaeger, Trivy,
-Snyk, Falco, Chaos Mesh, Gremlin, Steadybit, entre outras.
-
 
 Terraform, Ansible, Jenkins, GitHub Actions, Azure DevOps,
 Elastic Stack, Grafana, Jaeger, Trivy, Snyk, Falco, Chaos Mesh, Gremlin, Steadybit, entre outras.
