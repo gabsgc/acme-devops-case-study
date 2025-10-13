@@ -15,7 +15,7 @@ To design a DevOps transformation journey for ACME by integrating technical prac
 ### ⚙️ Applied Technical Practices
 
 - **Infrastructure as Code (IaC)** – Automated and versioned infrastructure
-- **Continuous Integration (CI) **– Automated builds and testing
+- **Continuous Integration (CI)** – Automated builds and testing
 - **Continuous Delivery (CD)** – Secure and automated deployments
 - **Monitoring & Observability** – Integrated metrics, logs, and traces
 - **DevSecOps** – Security built into every stage of the pipeline
@@ -29,13 +29,12 @@ To design a DevOps transformation journey for ACME by integrating technical prac
 
 ### 💡 Expected Outcomes
 
-Reduced production failures and security incidents
-Faster delivery of new features with higher quality
+- Reduced production failures and security incidents
+- Faster delivery of new features with higher quality
+- A resilient and metrics-driven operational ecosystem
+- Stronger culture of collaboration and shared accountability
 
 ### 🧠 Referenced Technologies
 
 Terraform, Ansible, Jenkins, GitHub Actions, Azure DevOps,
 Elastic Stack, Grafana, Jaeger, Trivy, Snyk, Falco, Chaos Mesh, Gremlin, Steadybit, and others.
-tronger culture of collaboration and shared accountability
-
-A resilient and metrics-driven operational ecosystem
